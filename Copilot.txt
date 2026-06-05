@@ -1,0 +1,16 @@
+# ?? **2) Microsoft Copilot (마이크로소프트)**
+### ? 특징
+- Windows, Office, Edge, GitHub 등 **생태계 전체에 통합된 AI**
+- 문서 작성, 엑셀 분석, PPT 제작, 이메일 작성 등 업무에 최적화
+- GPT-4o 기반 모델 사용
+
+### ? 강점
+- Word/Excel/PowerPoint에서 바로 사용 가능
+- Windows 11에 기본 탑재
+- GitHub Copilot은 개발자용 AI로 최고 수준
+
+### ? 접근 방법
+- 웹: [https://copilot.microsoft.com](https://copilot.microsoft.com)
+- Windows 11 Copilot 버튼
+- Office 365 Copilot
+- GitHub Copilot (VS Code, JetBrains 등)
